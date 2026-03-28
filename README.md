@@ -60,3 +60,10 @@ This project analyzes employee data and predicts the probability of layoffs usin
 ---
 
 ## 📂 Project Structure
+📁 Employee-Layoff-Prediction
+│── app.py # Main Streamlit dashboard + ML pipeline
+│── users.txt # User authentication data
+│── requirements.txt # Python dependencies
+│── README.md # Project documentation
+│── assets/ # (Optional) Images / screenshots for README
+│── data/ # (Optional) Dataset (if added later)
